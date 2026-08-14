@@ -1,0 +1,264 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+        "type": "java",
+        "name": "PredicateExample",
+        "request": "launch",
+        "mainClass": "PredicateExample",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "Peminjaman",
+        "request": "launch",
+        "mainClass": "miniproject.Peminjaman",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "OptionalPractice2",
+        "request": "launch",
+        "mainClass": "OptionalPractice2",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "OptionalPractice",
+        "request": "launch",
+        "mainClass": "OptionalPractice",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "FileIO1",
+        "request": "launch",
+        "mainClass": "FileIO1",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "FileIO",
+        "request": "launch",
+        "mainClass": "FileIO",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "LambdaAndStreamAPI",
+        "request": "launch",
+        "mainClass": "LambdaAndStreamAPI",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "Generic",
+        "request": "launch",
+        "mainClass": "Generic",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "EnumDenganFieldMethod",
+        "request": "launch",
+        "mainClass": "EnumDenganFieldMethod",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "Enum",
+        "request": "launch",
+        "mainClass": "Enum",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "HashMap",
+        "request": "launch",
+        "mainClass": "HashMap",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "ArrayList",
+        "request": "launch",
+        "mainClass": "ArrayList",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "OOPKeywoardSuper",
+        "request": "launch",
+        "mainClass": "OOPKeywoardSuper",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "MethodOverloading",
+        "request": "launch",
+        "mainClass": "MethodOverloading",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "Percabangan",
+        "request": "launch",
+        "mainClass": "Percabangan",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "OopInheritance",
+        "request": "launch",
+        "mainClass": "OopInheritance",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "OopEnkapulasi",
+        "request": "launch",
+        "mainClass": "OopEnkapulasi",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "OOP",
+        "request": "launch",
+        "mainClass": "OOP",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "Fibonacci",
+        "request": "launch",
+        "mainClass": "latihan3.Fibonacci",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "KamusSederhana",
+        "request": "launch",
+        "mainClass": "latihan3.KamusSederhana",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "BoobleSortManual",
+        "request": "launch",
+        "mainClass": "latihan3.BoobleSortManual",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "NilaiUjian",
+        "request": "launch",
+        "mainClass": "latihan3.NilaiUjian",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "ArrayOperasiUmum",
+        "request": "launch",
+        "mainClass": "ArrayOperasiUmum",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "CekPalindrom",
+        "request": "launch",
+        "mainClass": "latihan2.CekPalindrom",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "Faktorial",
+        "request": "launch",
+        "mainClass": "latihan2.Faktorial",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "TebakAngka",
+        "request": "launch",
+        "mainClass": "latihan2.TebakAngka",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "PolaBintang",
+        "request": "launch",
+        "mainClass": "latihan2.PolaBintang",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "Method",
+        "request": "launch",
+        "mainClass": "Method",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "BilanganPrima",
+        "request": "launch",
+        "mainClass": "latihan2.BilanganPrima",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "TahunKabisat",
+        "request": "launch",
+        "mainClass": "latihan2.TahunKabisat",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "Kalkulator",
+        "request": "launch",
+        "mainClass": "latihan2.Kalkulator",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "SisaKembalian",
+        "request": "launch",
+        "mainClass": "latihan1.SisaKembalian",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "HitungDiskon",
+        "request": "launch",
+        "mainClass": "latihan1.HitungDiskon",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "KonversiSuhu",
+        "request": "launch",
+        "mainClass": "latihan1.KonversiSuhu",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "PersegiPanjang",
+        "request": "launch",
+        "mainClass": "latihan1.PersegiPanjang",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "Biodata",
+        "request": "launch",
+        "mainClass": "latihan1.Biodata",
+        "projectName": "belajar-java_e47dee89"
+    },
+    {
+        "type": "java",
+        "name": "Run Biodata",
+        "request": "launch",
+        "mainClass": "latihan1.Biodata",
+        "projectName": "belajar-java_e47dee89"
+    }
+]
+}

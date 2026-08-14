@@ -1,0 +1,11 @@
+{
+  "java.project.sourcePaths": [
+    "${workspaceFolder}",
+    "${workspaceFolder}/latihan-modul",
+    "${workspaceFolder}/latihan-modul/dasar",
+    "${workspaceFolder}/latihan-jar",
+    "${workspaceFolder}/src/main/latihan"
+  ],
+  "java.project.outputPath": "${workspaceFolder}/bin",
+  "java.configuration.updateBuildConfiguration": "automatic"
+}

@@ -1,0 +1,5 @@
+Nama: Arya
+Umur: 20
+NIM: 1234567
+Alamat: Jakarta
+IPK: 3.75
